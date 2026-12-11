@@ -1,6 +1,6 @@
 # Test Functions
 
-Numerical companion to **From Spacetime Bumps to Near-Tsirelson Correlations: A Modular Route for the Massive Majorana Field** (S. P. Sorella, V7).
+Numerical companion to **From Spacetime Localization to Near-Tsirelson Correlations: A Modular Route for the Massive Majorana Field** (S. P. Sorella; convergence update for V10).
 
 This repository collects the available calculation programs, numerical arrays, convergence records, and the three figure PDFs used in the final manuscript. It also provides a tested reconstruction pipeline. No manuscript drafts, correspondence, credentials, or local backups are included.
 
@@ -73,3 +73,7 @@ For an individual positive factorized bump, the untruncated positive exponential
 The original generators of Figures 1 and 2 were unavailable. Exact figure PDFs are archived and reconstructed numerical illustrations are supplied transparently; full historical, byte-for-byte reproduction of those two figures is not claimed.
 
 No license has been selected for this initial deposit.
+
+## V10: one-factor convergence checks
+
+The new `convergence/v10/` folder contains a self-contained program, all individual recalculated Bell values, parameter settings and convergence summaries for all six scales at Omega=0.05. Run `python convergence/v10/convergence.py`. It varies rapidity step, rapidity domain, frequency step, bump nodes, and adaptive residual-transform tolerances separately. The plateau-subtracted adaptive route does not use the CZT sum. All displayed table values retain their four decimal places. The small L=80 to L=100 decrease is resolved relative to the observed variations. See that folder's README for details and limitations. The prior package is retained unchanged.
